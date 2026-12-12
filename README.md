@@ -1,1 +1,2 @@
 # ALGORITHMIC-METHODS-FOR-MATHEMATICAL-MODELS
+The project focuses on an energy optimization problem in which the objective is to minimize energy consumption while meeting a minimum profit threshold and scheduling constraints. Four approaches are considered: Integer Linear Programming (ILP), Greedy, Greedy with Local Search and GRASP. The main focus is on the trade-offs between solution quality, execution time and scalability. The algorithms are evaluated on generated problem instances of different sizes.
