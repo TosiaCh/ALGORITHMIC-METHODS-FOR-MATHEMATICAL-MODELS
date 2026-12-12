@@ -1,0 +1,31 @@
+
+<<< setup
+
+
+<<< generate
+
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_TimeLimit                               1800
+Presolve has eliminated 5 rows and 1 columns...
+Presolve has improved bounds 29996 times...
+Aggregator has done 14996 substitutions...
+Tried aggregator 2 times.
+MIP Presolve eliminated 5 rows and 1 columns.
+MIP Presolve modified 14996 coefficients.
+Aggregator did 14996 substitutions.
+Reduced MIP has 23550 rows, 15004 columns, and 55263135 nonzeros.
+Reduced MIP has 15000 binaries, 4 generals, 0 SOSs, and 0 indicators.
+Presolve time = 27.86 sec. (29398.88 ticks)
+Found incumbent of value 685402.000000 after 33.26 sec. (35376.16 ticks)
+Probing time = 0.20 sec. (7.44 ticks)
+Presolve has eliminated 0 rows and 0 columns...
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 23550 rows, 15004 columns, and 55263135 nonzeros.
+Reduced MIP has 15000 binaries, 4 generals, 0 SOSs, and 0 indicators.
+Presolve time = 22.70 sec. (20654.76 ticks)
+Probing time = 0.19 sec. (7.44 ticks)
+Clique table members: 8.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 8 threads.
